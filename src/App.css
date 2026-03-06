@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.app-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.chat-window {
+  width: 100%;
+  max-width: 550px;
+  height: 85vh;
+  max-height: 700px;
+  background: #ffffff;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .app-wrapper {
+    padding: 10px;
+  }
+
+  .chat-window {
+    max-width: 100%;
+    height: 90vh;
+    max-height: none;
+    border-radius: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .app-wrapper {
+    padding: 0;
+  }
+
+  .chat-window {
+    height: 100vh;
+    max-height: none;
+    border-radius: 0;
+  }
+}
